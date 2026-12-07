@@ -1,0 +1,15 @@
+{
+  "name": "Salah Times",
+  "short_name": "Salah",
+  "description": "Prayer times and qibla compass, calculated on your device. No ads.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0d1b22",
+  "theme_color": "#0d1b22",
+  "icons": [
+    { "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
